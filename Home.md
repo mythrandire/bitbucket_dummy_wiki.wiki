@@ -22,7 +22,8 @@ Common email: e4040TAs@columbia.edu
 
 ## Course Description
 
-The course covers theoretical underpinnings, architecture and performance, datasets, and applications of neural networks and deep learning. The course will use Python coding language, TensorFlow deep learning framework and Google Cloud computational platform with graphics processing units (GPUs). The main resource for the course is the book entitled ["Deep Learning"](http://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville, MIT Press, http://www.deeplearningbook.org, 2016.
+The course covers theoretical underpinnings, architecture and performance, datasets, and applications of neural networks and deep learning. The course will use Python coding language, TensorFlow deep learning framework and Google Cloud computational platform with graphics processing units (GPUs). The main resource for the course is the book entitled ["Deep Learning"](http://www.deeplearningbook.org/) by Ian Goodfellow, Yoshua Bengio, and Aaron Courville, MIT Press, 2016.
+
 Students will contribute to the course by:
 
 1. **Assignments:** Each student has to complete his/her own coding tasks and questions, using python, TensorFlow framework Jupyter notebook, and code management tools.
