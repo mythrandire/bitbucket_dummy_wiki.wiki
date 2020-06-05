@@ -1,6 +1,4 @@
-# ECBM E4040 Neural Networks and Deep Learning
-
-## Course Wiki for Fall 2020
+# Course Wiki for Fall 2020
 
 This wiki serves as the primary point of reference for all instructors and students taking the course. Herein you will find the course description, instructor contacts, grading policy and instructions on computational environments and technical demos. 
 
