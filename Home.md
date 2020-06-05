@@ -9,10 +9,14 @@ This wiki serves as the primary point of reference for all instructors and stude
 ### Zoran Kostic, PhD
 
 Associate Professor of Professional Practice, Electrical Engineering Dept., Columbia University.
-zk2172@columbia.edu, `[instructor webpage](https://sites.google.com/site/mobiledcc/people/zk-my-page)`, Office Hours: Th. 11:30am-1pm, Shapiro 813, (for email communication use subject "E4040 deep learning from student")
+zk2172@columbia.edu, [instructor webpage](https://sites.google.com/site/mobiledcc/people/zk-my-page), Office Hours: Th. 11:30am-1pm, Shapiro 813, (for email communication use subject "E4040 deep learning from student")
 
 ### Course Assistants
 
+Common email: e4040TAs@columbia.edu
 
+| Name | Office Hours |
+|------|--------------|
+|FirstName LastName| information, timing|
 
 
