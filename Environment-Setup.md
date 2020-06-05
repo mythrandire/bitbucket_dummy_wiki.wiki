@@ -20,5 +20,5 @@ For computationally demanding assignments, students are encouraged to run their 
 
 [This tutorial] provides exact instructions on how to setup a VM instance for this course. 
 
-## [TensorFlow Tutorial](placeholder)
+## [TensorFlow Tutorial](https://www.tensorflow.org/tutorials)
 
